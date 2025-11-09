@@ -1,12 +1,35 @@
-# React + Vite
+# Bistro Boss Restaurant Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live Link: https://bistro-boss-tow-user-project.web.app
 
-Currently, two official plugins are available:
+This is a complete restaurant web application built using React, Firebase Authentication, Secure API, Protected Dashboard, Order Processing and Advance React JS Topics.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- User Login / Register (Firebase Auth)
+- Protected Private Routes
+- Role Based Dashboard (User + Admin)
+- Add Food Item (Admin)
+- Manage Menu (Admin)
+- Order Food, Checkout Flow (User)
+- Axios Secure + JWT Based Security
+- Advanced React Hooks and State Management
+- Firebase Hosting + Vercel Deployment
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React JS
+- React Router DOM
+- Tailwind + DaisyUI
+- Firebase Authentication
+- Node.js + Express Backend
+- MongoDB Database
+- Axios Public + Axios Secure
+- Toast Notification
+- Swiper Slider
+- Vercel Deployment for Server
+
+## Setup Instructions
+
+Clone project then run:
+
